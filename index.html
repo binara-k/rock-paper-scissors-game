@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="choices">
+      <button class="choice" data-choice="rock">
+        <i class="fa-solid fa-hand-back-fist"></i> Rock
+      </button>
+      <button class="choice" data-choice="paper">
+        <i class="fa-solid fa-hand"></i> Paper
+      </button>
+      <button class="choice" data-choice="scissors">
+        <i class="fa-solid fa-hand-scissors"></i> Scissors
+      </button>
+    </div>
+
+    <div class="results">
+      <p id="user-choice">You chose: -</p>
+      <p id="computer-choice">Computer chose: -</p>
+      <h2 id="winner">Winner: -</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
