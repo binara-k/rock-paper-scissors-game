@@ -2,6 +2,10 @@
 
 A simple and interactive Rock Paper Scissors game built using HTML, CSS, and JavaScript. Play against the computer, make your choice, and see who wins!
 
+## Screenshots
+
+![Rock Paper Scissors Game](screenshots/rock-paper-scissors.png)
+
 ## Features
 
 - **Three Game Choices:** Choose between Rock, Paper, and Scissors.
@@ -23,6 +27,9 @@ A simple and interactive Rock Paper Scissors game built using HTML, CSS, and Jav
 ```text
 Rock-Paper-Scissors/
 │
+├── screenshots/
+│   └── rock-paper-scissors.png
+│
 ├── index.html
 ├── style.css
 ├── script.js
@@ -42,7 +49,7 @@ git clone https://github.com/binara-k/rock-paper-scissors-game.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd rock-paper-scissors
+cd rock-paper-scissors-game
 ```
 
 ### 3. Run the Application
