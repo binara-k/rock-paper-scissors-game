@@ -2,7 +2,7 @@
 
 A simple and interactive Rock Paper Scissors game built using HTML, CSS, and JavaScript. Play against the computer, make your choice, and see who wins!
 
-## Screenshots
+## Application Screenshots
 
 ![Rock Paper Scissors Game](screenshots/rock-paper-scissors.png)
 
